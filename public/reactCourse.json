@@ -1,0 +1,39 @@
+{
+  "title": "Раздел React",
+  "chapters": [
+    {
+      "id": "intro",
+      "title": "Глава 1. Введение в React",
+      "text": "asdasd",
+      "topics": [
+        {
+          "id": "what-is-react",
+          "title": "Что такое React",
+          "text": "asdasd"
+        },
+        {
+          "id": "first-app",
+          "title": "Первое приложение",
+          "text": "asdasd"
+        }
+      ]
+    },
+    {
+      "id": "basics",
+      "title": "Глава 2. Основы React",
+      "text": "asdasd",
+      "topics": [
+        {
+          "id": "components",
+          "title": "Компоненты",
+          "text": "asdasd"
+        },
+        {
+          "id": "props",
+          "title": "Props",
+          "text": "asdasd"
+        }
+      ]
+    }
+  ]
+}
